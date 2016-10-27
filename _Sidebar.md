@@ -1,6 +1,7 @@
 ### FlaUI
 * **Information**
   * [[Home]]
+  * [[FAQ]]
 * **Quick Guide**
   * [[Simple Usage|Simple-usage]]
 * **Elements**
