@@ -7,4 +7,4 @@ Theoretically yes but practically it seems to have some issues. It seems that as
 ### Performance issues in an UI application which uses FlaUI
 Basically it should work. But if you use some FlaUI methods which interact with your application itself from the UI thread of your application, you might see weird behaviors (for example if you register for the FocusChangedEvent).<br />
 Best is, to use a separate task for those calls.<br />
-More information: https://msdn.microsoft.com/en-us/library/windows/desktop/ee671692%28v=vs.85%29.aspx
+More information: [MSDN: Understanding Threading Issues]https://msdn.microsoft.com/en-us/library/windows/desktop/ee671692%28v=vs.85%29.aspx)
