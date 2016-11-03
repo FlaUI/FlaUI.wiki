@@ -1,1 +1,1 @@
-A mouse helper class is also available. You can access it by calling ```Mouse.Instance```.
+A mouse helper class is also available. You can access it by using the static ```Mouse``` class.
