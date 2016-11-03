@@ -8,3 +8,6 @@ Theoretically yes but practically it seems to have some issues. It seems that as
 Basically it should work. But if you use some FlaUI methods which interact with your application itself from the UI thread of your application, you might see weird behaviors (for example if you register for the FocusChangedEvent).<br />
 Best is, to use a separate task for those calls.<br />
 More information: [MSDN: Understanding Threading Issues](https://msdn.microsoft.com/en-us/library/windows/desktop/ee671692%28v=vs.85%29.aspx)
+
+### I get an error about interop.UIAutomationCore which cannot be found
+This is the generated interop wrapper for the UIA3 automation types and commands. In general, FlaUI installs it automatically in your project but sometimes it can happen that it is added but it fails to set the ```Embed Interop Types``` property to false. So to fix this, just lookup the ```interop.UIAutomationCore``` in your projects references and set this property to false. This makes sure that the dll gets copied to the output.

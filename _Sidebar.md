@@ -8,6 +8,7 @@
   * [[Context Menu|ContextMenu]]
 * **Components**
   * [[TreeWalker]]
+  * [[Searching]]
 * **Input**
   * [[Mouse]]
   * [[Keyboard]]
