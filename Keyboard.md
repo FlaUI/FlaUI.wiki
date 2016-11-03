@@ -1,4 +1,4 @@
-A keyboard helper class is also available. You can access it by calling ```Keyboard.Instance```.<br />
+A keyboard helper class is also available. You can access it by using the static ```Keyboard``` class.<br />
 There are three kind of methods:
 * Press - Presses the desired key
 * Release - Releases the desired key
