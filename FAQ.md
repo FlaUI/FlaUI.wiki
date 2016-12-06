@@ -11,3 +11,29 @@ More information: [MSDN: Understanding Threading Issues](https://msdn.microsoft.
 
 ### I get an error about interop.UIAutomationCore which cannot be found
 This is the generated interop wrapper for the UIA3 automation types and commands. In general, FlaUI installs it automatically in your project but sometimes it can happen that it is added but it fails to set the ```Embed Interop Types``` property to false. So to fix this, just lookup the ```interop.UIAutomationCore``` in your projects references and set this property to false. This makes sure that the dll gets copied to the output.
+
+### A WPF TextBlock is not visible when it is in a template
+This is an issue inside the ```TextBlockAutomationPeer```. In that case, it returns ```false``` in its ```IsControlElementCore``` method and therefore is not visible (except for a raw tree walker). One solution is to create a subclass of the original TextBlock which fixes this issue which could look like:
+```
+public class AutomatisableTextBlock : TextBlock
+{
+    protected override AutomationPeer OnCreateAutomationPeer()
+    {
+        return new AlwaysVisibleTextBlockAutomationPeer(this);
+    }
+}
+
+public class AlwaysVisibleTextBlockAutomationPeer : TextBlockAutomationPeer
+{
+    public AlwaysVisibleTextBlockAutomationPeer(TextBlock t) : base(t) { }
+ 
+    protected override bool IsControlElementCore()
+    {
+         return true;
+    }
+}
+```
+Other solutions would be to create your own implementation of the TextBlock or use TextBox instead.<br />
+Sources:
+* http://www.jonathanantoine.com/2011/11/09/coded-ui-tests-my-textblock-is-not-found-how-to-find-it
+* https://blogs.msdn.microsoft.com/jsocha/2012/11/20/making-a-textblock-in-a-datatemplate-accessible
