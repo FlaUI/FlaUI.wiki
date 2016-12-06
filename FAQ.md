@@ -14,7 +14,7 @@ This is the generated interop wrapper for the UIA3 automation types and commands
 
 ### A WPF TextBlock is not visible when it is in a template
 This is an issue inside the ```TextBlockAutomationPeer```. In that case, it returns ```false``` in its ```IsControlElementCore``` method and therefore is not visible (except for a raw tree walker). One solution is to create a subclass of the original TextBlock which fixes this issue which could look like:
-```
+```csharp
 public class AutomatisableTextBlock : TextBlock
 {
     protected override AutomationPeer OnCreateAutomationPeer()
