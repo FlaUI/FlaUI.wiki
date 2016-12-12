@@ -37,3 +37,4 @@ Other solutions would be to create your own implementation of the TextBlock or u
 Sources:
 * http://www.jonathanantoine.com/2011/11/09/coded-ui-tests-my-textblock-is-not-found-how-to-find-it
 * https://blogs.msdn.microsoft.com/jsocha/2012/11/20/making-a-textblock-in-a-datatemplate-accessible
+* http://miketwo.blogspot.ch/2007/07/control-templates-and-uiautomation-dont.html
