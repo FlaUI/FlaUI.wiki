@@ -25,10 +25,11 @@ var child = parent.FindFirstChild(cf => cf.ByAutomationId("someId"));
 ```
 ### Search Conditions
 The search conditions describe the "where" of the search. The following conditions are available:
-| Condition | Description |
-| ----- | ----- | ----- |
-| AndCondition |
-| OrCondition |
-| BoolCondition |
-| NotCondition |
-| PropertyCondition |
+
+| Condition         | Description |
+| ----------------- | ----------- |
+| AndCondition      | Used to put multiple conditions together with an and |
+| OrCondition       | Used to put multiple conditions together with an or |
+| BoolCondition     | Used for simple true and false conditions, usually not needed |
+| NotCondition      | Used to negate a condition |
+| PropertyCondition | Used to search for specific properties like name or automation id |
