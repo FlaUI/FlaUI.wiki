@@ -1,5 +1,12 @@
+# Table of Contents
+1. [Intro to searching](#intro-to-searching)
+2. [Primary search methods](#primary-search-methods)
+3. [Search Conditions](#search-conditions)
+3. [Searching by XPath](#searching-by-xpath)
+
 ### Intro to searching
 Searching controls is probably the most important things that need to be done when doing UI tests. FlaUI provides several possibilities to make this as easy as possible.
+
 ### Primary search methods
 Each ```AutomationElement``` has a bunch of methods which help you with that.<br />
 ```FindFirst``` and ```FindAll``` can be used to fully control the search. They are pretty much redirected 1:1 to the native calls.<br />
