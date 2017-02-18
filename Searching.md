@@ -10,6 +10,8 @@ There are convenience methods available for searching in children or descendants
 * FindFirstDescendant
 * FindAllDescendants
 
+There is also a ```FindFirstNested``` and ```FindAllNested``` method where you can pass an array of conditions and it searches each level of the array in the children of the previous one.
+
 Examples:<br />
 ```
 // Full manual search and condition creation
@@ -33,3 +35,15 @@ The search conditions describe the "where" of the search. The following conditio
 | BoolCondition     | Used for simple true and false conditions, usually not needed |
 | NotCondition      | Used to negate a condition |
 | PropertyCondition | Used to search for specific properties like name or automation id |
+
+Conditions can be either directly created or with the ```ConditionFactory``` (available on any element).
+
+### Searching by XPath
+Use ```FindFirstByXPath``` and ```FindAllByXPath``` to search for an element by XPath. The node name is the ```ControlType``` of the element. The element where you call the find method is the root element of the search.
+Currently supported attributes are:
+* AutomationId
+* Name
+* ClassName
+* HelpText
+
+Be aware that certain things, like searching in submenues, does not work since the search by XPath only finds elements currently available by UIA wheres submenues mostly need a click on the parent menu item to be available to UIA.
