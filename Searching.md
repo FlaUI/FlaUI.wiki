@@ -1,4 +1,4 @@
-**Table of Contents**
+### Table of Contents
 1. [Intro to searching](#intro-to-searching)
 2. [Primary search methods](#primary-search-methods)
 3. [Search Conditions](#search-conditions)
