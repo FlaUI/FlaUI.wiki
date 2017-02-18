@@ -1,7 +1,10 @@
-Searching controls is probably the most important things that need to be done when doing UI tests. FlaUI provides several possibilities to make this as easy as possible.<br />
+### Intro to searching
+Searching controls is probably the most important things that need to be done when doing UI tests. FlaUI provides several possibilities to make this as easy as possible.
+### Primary search methods
 Each ```AutomationElement``` has a bunch of methods which help you with that.<br />
 ```FindFirst``` and ```FindAll``` can be used to fully control the search. They are pretty much redirected 1:1 to the native calls.<br />
-Since the most used search methods are searching for childs or in the descendants, there are convenience methods available for that:
+You can pass a ```TreeScope``` to define in which scope the search should be and a ```ConditionBase```which describes what it should search.
+There are convenience methods available for searching in children or descendants:
 * FindFirstChild
 * FindAllChildren
 * FindFirstDescendant
@@ -20,3 +23,12 @@ var child = parent.FindFirstChild(ConditionFactory.ByAutomationId("someId"));
 // Using the convenience method and the func notation
 var child = parent.FindFirstChild(cf => cf.ByAutomationId("someId"));
 ```
+### Search Conditions
+The search conditions describe the "where" of the search. The following conditions are available:
+| Condition | Description |
+| ----- | ----- | ----- |
+| AndCondition |
+| OrCondition |
+| BoolCondition |
+| NotCondition |
+| PropertyCondition |
