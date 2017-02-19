@@ -38,3 +38,9 @@ Sources:
 * http://www.jonathanantoine.com/2011/11/09/coded-ui-tests-my-textblock-is-not-found-how-to-find-it
 * https://blogs.msdn.microsoft.com/jsocha/2012/11/20/making-a-textblock-in-a-datatemplate-accessible
 * http://miketwo.blogspot.ch/2007/07/control-templates-and-uiautomation-dont.html
+
+### When using DevExpress controls, some things (like tab content) is not updated
+By default, DevExpress controls do not raise automation events, as these events may decrease the application performance. To make sure that the events are raised properly, set the ClearAutomationEventsHelper.IsEnabled static property to false:
+```csharp
+ClearAutomationEventsHelper.IsEnabled = false;
+```
