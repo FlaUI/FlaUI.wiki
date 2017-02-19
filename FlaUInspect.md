@@ -7,3 +7,11 @@ On startup, you can choose if you want to use UIA2 or UIA3 (see [[FAQ]] why you 
 
 ###### Main Screen
 [[images/flauinspect/main_screen.png]]
+
+In the ```Mode``` menu, you can choose a few different options:
+
+| Mode | Description |
+| ---- | ----------- |
+| Hover Mode | Enable this mode to select the item the mouse is over immediately in FlaUInspect when control is pressed |
+| Focus Tracking | Enable this mode that the focused element is always automatically selected in FlaUInspect |
+| Show XPath | Enable this option to show a simple XPath to the current selected element in the StatusBar of FlaUInspect|
