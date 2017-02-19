@@ -1,4 +1,4 @@
-You can use FlaUI fairly easy in PowerShell. Just load the ```Core``` and the desired UIA library into PowerShell and you're ready to go.
+You can use FlaUI fairly easy in PowerShell. Just load the ```Core``` and the desired UIA library into PowerShell and you're ready to go.<br/>
 PowerShell 3+ Example:
 ```PowerShell
 Add-Type -Path 'E:\Development\MyGitHub\FlaUI\src\FlaUI.UIA3\bin\Debug\FlaUI.Core.dll'
