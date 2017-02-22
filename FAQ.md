@@ -44,3 +44,7 @@ By default, DevExpress controls do not raise automation events, as these events 
 ```csharp
 ClearAutomationEventsHelper.IsEnabled = false;
 ```
+
+### What things work with UIA2 but not with UIA3?
+Currently know are the following:
+* RangeValuePattern in WinForms only returns 0-100 range but works correctly in UIA2.
