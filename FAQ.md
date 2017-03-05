@@ -51,3 +51,6 @@ Currently know are the following:
 
 ### Application.MainWindow / GetMainWindow does not return the correct Window
 Unfortunately the main window of a process can be very "instable". Meaning that it can change during the runtime of your application. For example menus or contextmenus often become the processes main window. So the best is to safe it in a variable in the beginning or use other methods to get to the desired window (for example with Application.GetAllTopLevelWindows).
+
+### Various strange behaviour encountered
+* The native GetClickablePoint might return an exception but the property ClickablePoint returns a correct point.
