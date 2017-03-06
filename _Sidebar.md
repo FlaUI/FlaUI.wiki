@@ -3,7 +3,7 @@
   * [[Home]]
   * [[FAQ]]
 * **Quick Guide**
-  * [[Simple Usage|Simple-usage]]
+  * [[Introduction]]
   * [[FlaUI in PowerShell|flaui-in-powershell]]
 * **Elements**
   * [[Context Menu|ContextMenu]]
