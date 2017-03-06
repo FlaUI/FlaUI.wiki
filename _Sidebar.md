@@ -10,6 +10,7 @@
 * **Components**
   * [[TreeWalker]]
   * [[Searching]]
+  * [[Caching]]
 * **Input**
   * [[Mouse]]
   * [[Keyboard]]
