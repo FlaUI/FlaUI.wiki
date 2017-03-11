@@ -52,6 +52,7 @@ Unfortunately the main window of a process can be very "instable". Meaning that 
 Currently know are the following:
 #### UIA2 only
 * The WinForms Slider works as expected in UIA2 but in UIA3, it always has a range from 0-100.
+
 #### UIA3 only
 * The WinForms Spinner does not work at all in UIA2, in UIA3 you can get and set values with the nested edit control. You cannot use the RangeValuePattern neither in UIA2 nor in UIA3.
 
