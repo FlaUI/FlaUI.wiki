@@ -48,9 +48,12 @@ ClearAutomationEventsHelper.IsEnabled = false;
 ### Application.MainWindow / GetMainWindow does not return the correct Window
 Unfortunately the main window of a process can be very "instable". Meaning that it can change during the runtime of your application. For example menus or contextmenus often become the processes main window. So the best is to safe it in a variable in the beginning or use other methods to get to the desired window (for example with Application.GetAllTopLevelWindows).
 
-### What things work with UIA2 but not with UIA3?
+### What things work with only with UIA2 or only with UIA3?
 Currently know are the following:
-* RangeValuePattern in WinForms only returns 0-100 range but works correctly in UIA2.
+#### UIA2 only
+* The WinForms Slider works as expected in UIA2 but in UIA3, it always has a range from 0-100.
+#### UIA3 only
+* The WinForms Spinner does not work at all in UIA2, in UIA3 you can get and set values with the nested edit control. You cannot use the RangeValuePattern neither in UIA2 nor in UIA3.
 
 ### Various strange behaviour encountered
 * The native GetClickablePoint might return an exception but the property ClickablePoint returns a correct point.
