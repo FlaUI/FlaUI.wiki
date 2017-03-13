@@ -10,7 +10,7 @@ $mw = $app.GetMainWindow($uia)
 Write-Host $mw.Title
 $title = $mw.FindFirstChild($uia.ConditionFactory.ByControlType([FlaUI.Core.Definitions.ControlType]::TitleBar))
 $buttons = $title.FindAllChildren($uia.ConditionFactory.ByControlType([FlaUI.Core.Definitions.ControlType]::Button))
-$closeButton = [FlaUI.Core.AutomationElements.Infrastructure.AutomationElementConversionExtensions]::AsButton($buttons[2])
+$closeButton = $buttons[2].AsButton()
 $closeButton.Invoke()
 $uia.Dispose()
 $app.Dispose()
