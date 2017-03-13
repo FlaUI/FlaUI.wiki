@@ -1,0 +1,1 @@
+Every element you use is in the end an ```AutomationElement```. Objects of this class provide all the basic functionalities used in UI automation. All implemented element classes are based on ```AutomationElement``` and just provide nice wrappers and direct access to the most used properties and methods of that element.
