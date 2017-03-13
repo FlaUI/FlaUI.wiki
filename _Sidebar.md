@@ -8,6 +8,7 @@
 * **Elements**
   * [[Context Menu|ContextMenu]]
 * **Components**
+  * [[AutomationElement]]
   * [[TreeWalker]]
   * [[Searching]]
   * [[Caching]]
