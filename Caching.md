@@ -1,5 +1,8 @@
 # Introduction to caching
 UIA directly supports caching. The usage of it takes getting used to. You need to understand how and when to use it so it really helps you with automating an application.
+Caching makes the most sense if you have a lot of (static) controls where you need to get information from.
+For example, when you have a huge grid and you want to have the value of each cell. Here it would make sense to cache the value property of all descendants of the grid.
+
 # CacheRequest object
 To enable caching, you need a ```CacheRequest```object. This object contains the following important members:
 
