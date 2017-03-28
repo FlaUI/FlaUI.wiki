@@ -48,6 +48,9 @@ ClearAutomationEventsHelper.IsEnabled = false;
 ### Application.MainWindow / GetMainWindow does not return the correct Window
 Unfortunately the main window of a process can be very "instable". Meaning that it can change during the runtime of your application. For example menus or contextmenus often become the processes main window. So the best is to safe it in a variable in the beginning or use other methods to get to the desired window (for example with Application.GetAllTopLevelWindows).
 
+### Can FlaUI be used to automate Chrome?
+Chrome does not provide accessibility by default. But you can activate that by running Chrome with the command line argument ```--force-renderer-accessibility``` or by setting the accessibility settings by opening ```chrome://accessibility/``` in Chrome.
+
 ### What things work with only with UIA2 or only with UIA3?
 Currently know are the following:
 #### UIA2 only
