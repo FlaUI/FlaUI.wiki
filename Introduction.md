@@ -20,4 +20,8 @@ The pattern object provides several possibilities to access the pattern:
 * PatternOrDefault - Returns the pattern object or null, if the pattern is not supported.
 * TryGetPattern - Returns true if the pattern is supported and false otherwise.
 * IsSupported - A simple flag to show, if a pattern is supported or not
-# Simple usage
+
+# Examples
+FlaUI contains a lot of tests with are run in the CI when building.<br />
+These tests can be a very good start to see, what FlaUI is capable of and to get some ideas on how to use it.<br />
+You can get those tests by cloning FlaUI and checking out the project ```FlaUI.Core.UITests```.
