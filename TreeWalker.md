@@ -9,7 +9,7 @@ TreeWalkers can be retrieved from the AutomationBase object. There you find a Tr
   * Allows you to pass a condition to define, which elements should be walked.
 
 Example:
-```
+```csharp
 using (var automation = new UIA3Automation())
 {
     var treeWalker = automation.TreeWalkerFactory.GetControlViewWalker();
