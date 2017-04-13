@@ -54,3 +54,7 @@ Currently supported attributes are:
 * HelpText
 
 Be aware that certain things, like searching in submenues, does not work since the search by XPath only finds elements currently available by UIA wheres submenues mostly need a click on the parent menu item to be available to UIA.
+Example:
+```
+window.FindFirstByXPath($"/MenuBar/MenuItem[@Name='File']");
+```
