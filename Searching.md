@@ -20,15 +20,15 @@ There are convenience methods available for searching in children or descendants
 There is also a ```FindFirstNested``` and ```FindAllNested``` method where you can pass an array of conditions and it searches each level of the array in the children of the previous one.
 
 Examples:<br />
-```
+```csharp
 // Full manual search and condition creation
 var child = parent.FindFirst(TreeScope.Children, new PropertyCondition(Automation.PropertyLibrary.Element.AutomationIdProperty, "someId"));
 ```
-```
+```csharp
 // Using the convenience method and the ConditionFactory
 var child = parent.FindFirstChild(ConditionFactory.ByAutomationId("someId"));
 ```
-```
+```csharp
 // Using the convenience method and the func notation
 var child = parent.FindFirstChild(cf => cf.ByAutomationId("someId"));
 ```
@@ -55,6 +55,6 @@ Currently supported attributes are:
 
 Be aware that certain things, like searching in submenues, does not work since the search by XPath only finds elements currently available by UIA wheres submenues mostly need a click on the parent menu item to be available to UIA.
 Example:
-```
+```csharp
 window.FindFirstByXPath($"/MenuBar/MenuItem[@Name='File']");
 ```
