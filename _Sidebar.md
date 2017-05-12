@@ -2,6 +2,7 @@
 * **Information**
   * [[Home]]
   * [[FAQ]]
+  * [[Common Issues|Common-Issues]]
 * **Quick Guide**
   * [[Introduction]]
   * [[FlaUI in PowerShell|flaui-in-powershell]]
