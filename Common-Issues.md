@@ -3,8 +3,6 @@ Here is a list with the most common issues and how to solve them.
 # FlaUI
 
 ### Application.MainWindow / GetMainWindow does not return the correct Window
-This can happen if you have a splash screen and the ```app.GetMainWindow()``` somehow still returns the splash screen (even if it is already closed). You can try to use ```app.GetAllTopLevelWindows(automation)[0]``` to get the real window after the splash screen closed.
-
 Unfortunately the main window of a process can be very "instable". Meaning that it can change during the runtime of your application. For example menus or contextmenus often become the processes main window. Also a splash screen can become the main window and sometimes also stays the main window, even if the splash screen is closed/hidden. Best would be to use ```app.GetAllTopLevelWindows(automation)[0]``` or another search from ```automation.GetDesktop()``` to get the correct window you want.
 
 ### I get an error about interop.UIAutomationClient which cannot be found
