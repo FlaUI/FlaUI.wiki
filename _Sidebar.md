@@ -9,9 +9,10 @@
 * **Elements**
   * [[Context Menu|ContextMenu]]
 * **Components**
-  * [[TreeWalker]]
+  * [[Application]]
   * [[Searching]]
   * [[Caching]]
+  * [[TreeWalker]]
 * **Input**
   * [[Mouse]]
   * [[Keyboard]]
