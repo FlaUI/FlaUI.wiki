@@ -8,6 +8,7 @@
   * [[FlaUI in PowerShell|flaui-in-powershell]]
 * **Elements**
   * [[Context Menu|ContextMenu]]
+  * [[Menu]]
 * **Components**
   * [[Application]]
   * [[Searching]]
