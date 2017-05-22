@@ -1,0 +1,1 @@
+To force a Menu to use the Win32 logic to find the menuitems, set the property ```IsWin32Menu``` of the Menu to true.
