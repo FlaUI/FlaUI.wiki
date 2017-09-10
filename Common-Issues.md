@@ -49,7 +49,7 @@ ClearAutomationEventsHelper.IsEnabled = false;
 ```
 
 ### The bound command on a `ToggleButton` is not executed when it is toggled with `Toggle()`
-This is an issue with the `ToggleButtonAutomationPeer`. So either create your own `ToggleButton` with a fixed `AutomationPeer` or just use `Click()`
+This is an issue with the `ToggleButtonAutomationPeer`. So either create your own `ToggleButton` with a fixed `AutomationPeer` or just use `Click()`.
 
 # FlauInspect
 ### Certain controls do not show in FlaUInspect or show strange errors
