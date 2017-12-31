@@ -23,3 +23,4 @@ Currently know are the following:
 ### Can I use FlaUI with Java UI frameworks?
 * JavaFX has limited support for UIA. Many of the UIA patterns are not supported but since FlaUI moves the mouse cursor and sends mouse clicks it should be possible to interact with most applications.
 * Swing has no support for UIA.
+* More information on using FlaUI with Java UI frameworks can be found here [#127](https://github.com/Roemer/FlaUI/issues/127)
