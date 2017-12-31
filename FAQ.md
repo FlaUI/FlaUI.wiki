@@ -19,3 +19,7 @@ Currently know are the following:
 
 ### Various strange behaviour encountered
 * The native GetClickablePoint might return an exception but the property ClickablePoint returns a correct point.
+
+### Can I use FlaUI with Java UI frameworks?
+* JavaFX has limited support for UIA. Many of the UIA patterns are not supported but since FlaUI moves the mouse cursor and sends mouse clicks it should be possible to interact with most applications.
+* Swing has no support for UIA.
