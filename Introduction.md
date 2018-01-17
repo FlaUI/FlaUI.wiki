@@ -25,5 +25,5 @@ The pattern object provides several possibilities to access the pattern:
 
 # Examples
 FlaUI contains a lot of tests with are run in the CI when building.<br />
-These tests can be a very good start to see, what FlaUI is capable of and to get some ideas on how to use it.  <br />
+These tests can be a very good start to see, what FlaUI is capable of and to get some ideas on how to use it.<br />
 You can get those tests by cloning FlaUI and checking out the project ```FlaUI.Core.UITests```.
