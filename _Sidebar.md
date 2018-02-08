@@ -14,6 +14,7 @@
   * [[Searching]]
   * [[Caching]]
   * [[TreeWalker]]
+  * [[Retry]]
 * **Input**
   * [[Mouse]]
   * [[Keyboard]]
