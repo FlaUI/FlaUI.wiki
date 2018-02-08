@@ -16,7 +16,16 @@ Most of the methods provide all or some of following parameters:
 
 The following methods are available:
 ####  Retry.While
-####  Retry.While
-####  Retry.While
-####  Retry.While
-####  Retry.While
+This is the generic version (that is actually used by all others as well).
+This method allow you to define everything on your own.
+####  Retry.WhileTrue
+This method retries while the given method returns `true`.
+####  Retry.WhileFalse
+This method retries while the given method returns `false`.
+####  Retry.WhileNull
+This method retries while the given method returns `null`.
+####  Retry.WhileEmpty
+This method retries while the given method returns `null` or en empty `IEnumerable`.
+####  Retry.WhileException
+This method retries while the given method has an exception.
+There are two variants of it: one which returns succcess / fail and the other which returns the return value of the `retryMethod`.
