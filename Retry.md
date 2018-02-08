@@ -6,6 +6,10 @@ To make retrying easier, there is the static `Retry` class which provides help w
 Most of the methods provide all or some of following parameters:
 
 | Name | Description |
-| --- | --- | --- |
-| retryMethod | aaa |
-| checkMethod| aaa |
+| --- | --- |
+| retryMethod | The method that is run in the retry. |
+| checkMethod | A method that is used to decide if a retry is/isn't needed, can be based on the result of `retryMethod`. |
+| timeout | A `TimeSpan` defining how long it should retry until it times out. |
+| interval | A `TimeSpan` defining how long the interval between retries is. |
+| throwOnTimeout | A flag defining if the retry should throw a `TimeoutException` when it didn't complele within the given `timeout` or just should return a default value. |
+| ignoreException | A flag defining if the retry should continue if the `retryMethod` or `checkMethod` ends in an exception or if it should abort and just throw it. |
