@@ -3,6 +3,7 @@ Before v2.0.0, some Find methods automatically did some retrying, this is now re
 
 To make retrying easier, there is the static `Retry` class which provides help with retrying.
 
+## Parameters
 Most of the methods provide all or some of following parameters:
 
 | Name | Description |
@@ -14,6 +15,7 @@ Most of the methods provide all or some of following parameters:
 | throwOnTimeout | A flag defining if the retry should throw a `TimeoutException` when it didn't complele within the given `timeout` or just should return a default value. |
 | ignoreException | A flag defining if the retry should continue if the `retryMethod` or `checkMethod` ends in an exception or if it should abort and just throw it. |
 
+## Methods
 The following methods are available:
 ####  Retry.While
 This is the generic version (that is actually used by all others as well).
@@ -29,3 +31,10 @@ This method retries while the given method returns `null` or en empty `IEnumerab
 ####  Retry.WhileException
 This method retries while the given method has an exception.
 There are two variants of it: one which returns succcess / fail and the other which returns the return value of the `retryMethod`.
+
+## Examples
+```csharp
+Retry.WhileNull(() => window.FindFirstChild(
+    cf => cf.ByAutomationId("textboxName")),
+    throwOnTimeout: false, ignoreException: true);
+```
