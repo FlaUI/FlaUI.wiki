@@ -24,6 +24,20 @@ The pattern object provides several possibilities to access the pattern:
 * IsSupported - A simple flag to show, if a pattern is supported or not
 
 # Examples
+
+## Getting the value from an element that supports the value pattern
+Here is an example on how to get the value of an element that supports a value pattern:
+```csharp
+myElement.Patterns.Value.Pattern.Value.Value
+```
+This line looks rather strange but it absolutely makes sense. Here's a small description of the parts:
+* `myElement` is the element with the value pattern
+* `Patterns` is a container with all patterns
+* `Value` is the pattern we want
+* `Pattern` returns the pattern object
+* `Value` is the Value property object of the pattern
+* `Value` is the effective value of the property
+
 FlaUI contains a lot of tests with are run in the CI when building.<br />
 These tests can be a very good start to see, what FlaUI is capable of and to get some ideas on how to use it.<br />
 You can get those tests by cloning FlaUI and checking out the project ```FlaUI.Core.UITests```.
