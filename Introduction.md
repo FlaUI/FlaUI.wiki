@@ -38,6 +38,7 @@ This line looks rather strange but it absolutely makes sense. Here's a small des
 * `Value` is the Value property object of the pattern
 * `Value` is the effective value of the property
 
+## CI Tests
 FlaUI contains a lot of tests with are run in the CI when building.<br />
 These tests can be a very good start to see, what FlaUI is capable of and to get some ideas on how to use it.<br />
 You can get those tests by cloning FlaUI and checking out the project ```FlaUI.Core.UITests```.
