@@ -13,6 +13,7 @@
   * [[Application]]
   * [[Searching]]
   * [[Caching]]
+  * [[Capturing]]
   * [[TreeWalker]]
   * [[Retry]]
 * **Input**
