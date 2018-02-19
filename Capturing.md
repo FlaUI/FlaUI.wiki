@@ -22,20 +22,20 @@ The `InfoOverlay` adds a header/footer to the screenshot with a string in it. Th
 
 | Placeholder| Description |
 | --- | --- |
-| dt |  The current systems datetime, can additionally be followed with a .net format string. |
-| ct |  The custom timespan set on this overlay (<see cref="CustomTimeSpan"/>). |
-| name |  The machine name of the current system. |
-| cpu |  The cpu usage. |
-| mem.p.tot |  The physical total memory. |
-| mem.p.free |  The physical free memory. |
-| mem.p.used |  The physical used memory. |
-| mem.p.free.perc |  The physical free memory in percent. |
-| mem.p.used.perc |  The physical used memory in percent. |
-| mem.v.tot |  The virtual total memory. |
-| mem.v.free |  The virtual free memory. |
-| mem.v.used |  The virtual used memory. |
-| mem.v.free.perc |  The virtual free memory in percent. |
-| mem.v.used.perc |  The virtual used memory in percent. |
+| dt | The current systems datetime, can additionally be followed with a .net format string. |
+| rt | The recording timespan (needs to be set manually). |
+| name | The machine name of the current system. |
+| cpu | The cpu usage. |
+| mem.p.tot | The physical total memory. |
+| mem.p.free | The physical free memory. |
+| mem.p.used | The physical used memory. |
+| mem.p.free.perc | The physical free memory in percent. |
+| mem.p.used.perc | The physical used memory in percent. |
+| mem.v.tot | The virtual total memory. |
+| mem.v.free | The virtual free memory. |
+| mem.v.used | The virtual used memory. |
+| mem.v.free.perc | The virtual free memory in percent. |
+| mem.v.used.perc | The virtual used memory in percent. |
 
 ### Examples
 ```csharp
@@ -55,11 +55,11 @@ The last parameter is a function which defines how the video content should be c
 ### Examples
 ```csharp
 var ffmpegPath = await VideoRecorder.DownloadFFMpeg(@"C:\temp");
-var recordingStartTime = DateTime.UtcNow;
-_recorder = new VideoRecorder(15, 26, ffmpegPath, $@"C:\temp\{TestContext.CurrentContext.Test.ClassName}.mp4", () =>
+_recorder = new VideoRecorder(new VideoRecorderSettings { VideoQuality = 26, ffmpegPath = ffmpegPath, TargetVideoPath = $@"C:\temp\{TestContext.CurrentContext.Test.ClassName}.mp4" }, r =>
 {
+    var testName = TestContext.CurrentContext.Test.ClassName + "." + (_testMethodName ?? "[Setup]");
     var img = Capture.Screen();
-    img.ApplyOverlays(new InfoOverlay(img.DesktopBounds) { CustomTimeSpan = DateTime.UtcNow - recordingStartTime, OverlayStringFormat = @"{ct:hh\:mm\:ss\.fff} / {name} / CPU: {cpu} / RAM: {mem.p.used.perc}" }, new MouseOverlay(img.DesktopBounds));
+    img.ApplyOverlays(new InfoOverlay(img.DesktopBounds) { RecordTimeSpan = r.RecordTimeSpan, OverlayStringFormat = @"{rt:hh\:mm\:ss\.fff} / {name} / CPU: {cpu} / RAM: {mem.p.used}/{mem.p.tot} ({mem.p.used.perc}) / " + testName }, new MouseOverlay(img.DesktopBounds));
     return img;
 });
 ```
