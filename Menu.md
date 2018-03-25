@@ -7,3 +7,5 @@ var menu = window.FindFirstChild(cf => cf.Menu()).AsMenu();
 var edit = menu.Items["Edit"];
 edit.Invoke();
 ```
+
+*Note* Please note that `Invoke()` is used instead of `Click()` as the latter doesn't always work
