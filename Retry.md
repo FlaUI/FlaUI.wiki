@@ -32,6 +32,11 @@ This method retries while the given method returns `null` or en empty `IEnumerab
 This method retries while the given method has an exception.
 There are two variants of it: one which returns succcess / fail and the other which returns the return value of the `retryMethod`.
 
+## RetryResult
+The result of the `Retry` methods is a `RetryResult` (starting from 2.0.0-rc1). \
+The `RetryResult` object contains various information about the retry and its result. \
+It contains field with information about the run-time, duration, number of iterations but also fields about the last exception that occured in the retry and finally also the result of the retry method. Check out the class for more descriptions.
+
 ## Examples
 ```csharp
 Retry.WhileNull(() => window.FindFirstChild(
