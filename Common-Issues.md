@@ -15,6 +15,9 @@ This usually happens if your AUT (Application Under Test) runs elevated (as admi
 This happens if FlaUI runs in 32-bit but the application under test runs under 64-bit.
 Unchecked "Prefer 32-bit" in the projects build properties should fix that issue.
 
+If you get this error in a unit test project, you should change your test runner's settings to run tests as 64-bit. Settings will differ depending on your test runner, but in Visual Studio you can find this in the Test menu:  
+Test > Test Settings > Default Processor Architecture > X64
+
 ### A WPF TextBlock is not visible when it is in a template
 This is an issue inside the ```TextBlockAutomationPeer```. In that case, it returns ```false``` in its ```IsControlElementCore``` method and therefore is not visible (except for a raw tree walker). One solution is to create a subclass of the original TextBlock which fixes this issue which could look like:
 ```csharp
