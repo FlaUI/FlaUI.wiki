@@ -24,3 +24,8 @@ Currently know are the following:
 * JavaFX has limited support for UIA. Many of the UIA patterns are not supported but since FlaUI moves the mouse cursor and sends mouse clicks it should be possible to interact with most applications.
 * Swing has no support for UIA.
 * More information on using FlaUI with Java UI frameworks can be found here [#127](https://github.com/Roemer/FlaUI/issues/127)
+
+### How can I run FlaUI tests on a build server/agent?
+This can get tricky. In general, UI tests need a desktop session in order to interact with the application. Altough it is possible to run the tests without a desktop session if they solely work with UIA patterns (so no mouse). In order to get a desktop session to also use the mouse, the following tips might help you:
+* Make sure the build agent automatically logs in a user on startup (by using the Registry). As an alternative, you can try to RDP to the build agent before running tests automatically (for example with FreeRDP).
+* Make sure to never disconnect from RDP with just closing, use a script like `tscon 1 /dest:console` or even better: Don't use RDP, use VNC (like TightVNC) which never closes an users desktop session.
