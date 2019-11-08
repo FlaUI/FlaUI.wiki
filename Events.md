@@ -15,7 +15,9 @@ Events can be registered on the `AutomationElement` or the `AutomationBase` obje
 
 Example for a global event:
 ```csharp
-var eventHandler = automation.RegisterFocusChangedEvent(element => { Console.WriteLine($"Focused element: {element}"); });
+var eventHandler = automation.RegisterFocusChangedEvent(element => {
+    Console.WriteLine($"Focused element: {element}");
+});
 // When exiting the tests
 eventHandler.Dispose();
 ```
