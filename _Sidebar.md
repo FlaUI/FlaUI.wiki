@@ -16,6 +16,7 @@
   * [[Capturing]]
   * [[TreeWalker]]
   * [[Retry]]
+  * [[Events]]
 * **Input**
   * [[Mouse]]
   * [[Keyboard]]
