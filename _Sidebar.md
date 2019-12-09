@@ -20,5 +20,6 @@
 * **Input**
   * [[Mouse]]
   * [[Keyboard]]
+  * [[Touch]]
 * **Tools**
   * [[FlaUInspect]]
