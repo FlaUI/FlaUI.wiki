@@ -2,7 +2,7 @@
 UIA directly supports caching. Caching makes the most sense if you have a lot of (static) controls where you need to get information from.<br />
 For example, when you have a huge grid and you want to have the value of each cell. Here it would make sense to cache the value property of all descendants of the grid.<br />
 FlaUI tries to encapsulate most logic and makes it easier to enable caching for a part of your code.<br />
-In general, you create and activate a cache object and then all property requests are performed on the cached values. If you try to access a property which is not cached, an exception will be thrown.
+In general, you create and activate a cache object, then you perform **one** search with that cache request and then all property requests are performed on the cached values. If you try to access a property which is not cached, an exception will be thrown.
 
 # CacheRequest object
 To enable caching, you need a ```CacheRequest```object. This object contains the following important members:
@@ -19,11 +19,14 @@ To enable caching, you need a ```CacheRequest```object. This object contains the
 Using the cache is fairly straight forward.
 1. Create the ```CacheRequest``` object and fill it with the things to cache
 2. Activate the ```CacheRequest```
-3. Use the ```FindXXX``` methods as usual
-4. Access the properties of the found objects as usual
+3. Use **one**```FindXXX``` methods as usual
+4. Access the properties or the `CachedParent`/`CachedChildren` of the found objects as usual
 
 ## Example
 ### Example which caches an already found element itself
+In this example, an element that was already found is now searched again with caching enabled.
+In this case, the properties `AutomationId` and `Name` are cached so the two console outputs
+do not perform additional uia requests.
 ```csharp
 var cacheRequest = new CacheRequest();
 cacheRequest.TreeScope = TreeScope.Element;
@@ -34,6 +37,27 @@ using (cacheRequest.Activate())
 	var elementCached = myElement.FindFirst(TreeScope.Element, new TrueCondition());
 	Console.WriteLine(elementCached.Properties.AutomationId.Value);
 	Console.WriteLine(elementCached.Properties.Name.Value);
+}
+```
+### Example to print all cell values in a grid
+In this example, the rows and cells of a grid are cached.
+Here the name property of all descendants is cached.
+Note the usage of `CachedChildren` to access the cells in each row.
+```csharp
+var grid = <FindGrid>.AsGrid();
+var cacheRequest = new CacheRequest();
+cacheRequest.TreeScope = TreeScope.Descendants;
+cacheRequest.Add(Automation.PropertyLibrary.Element.Name);
+using (cacheRequest.Activate())
+{
+    var rows = _grid.Rows;
+    foreach (var row in rows)
+    {
+        foreach (var cell in row.CachedChildren)
+        {
+            Console.WriteLine(cell.Name);
+        }
+    }
 }
 ```
 
