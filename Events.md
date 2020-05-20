@@ -21,3 +21,33 @@ var eventHandler = automation.RegisterFocusChangedEvent(element => {
 // When exiting the tests
 eventHandler.Dispose();
 ```
+
+Example for a button invoked handle:
+```csharp
+var shrinkWaiter = new ManualResetEventSlim();
+var enlargeWaiter = new ManualResetEventSlim();
+
+using (var automation = new UIA3Automation())
+{
+    var app = Application.Launch("mspaint.exe");
+    var mainWindow = app.GetMainWindow(automation);
+    var shrinkButton = mainWindow.FindFirstDescendant("53252");
+    var enlargeButton = mainWindow.FindFirstDescendant("53253");
+
+    shrinkButton.RegisterAutomationEvent(automation.EventLibrary.Invoke.InvokedEvent, TreeScope.Element, (element, evnt) =>
+    {
+        Console.WriteLine("Shrink Clicked");
+        shrinkWaiter.Set();
+    });
+
+    enlargeButton.RegisterAutomationEvent(automation.EventLibrary.Invoke.InvokedEvent, TreeScope.Element, (element, evnt) =>
+    {
+        Console.WriteLine("Enlarge Clicked");
+        enlargeWaiter.Set();
+    });
+
+    WaitHandle.WaitAll(new[] { shrinkWaiter.WaitHandle, enlargeWaiter.WaitHandle });
+
+    app.Close();
+}
+```
