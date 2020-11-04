@@ -15,7 +15,7 @@ Properties of an ui element or an ui pattern are wrapped in ```AutomationPropert
 There is also an implicit cast implemented. So if you do ```string name = myElement.Properties.Name``` it will automatically use the ```ValueOrDefault``` and return that value directly.
 
 ## AutomationPattern
-UIA provides a bunch of patterns which can be implemented by controls. For example the ```Grid``` usually implements and provides the ```GridPattern``` which allows to access rows and cells. <br/ >
+UIA provides a bunch of patterns which can be implemented by controls. For example the ```Grid``` usually implements and provides the ```GridPattern``` which allows to access rows and cells. <br/>
 FlaUI wraps all patterns and allows accessing them with the ```.Pattern``` property on any ```AutomationElement```.
 The pattern object provides several possibilities to access the pattern:
 * Pattern - Returns the pattern object. Throws if the pattern is not supported.
