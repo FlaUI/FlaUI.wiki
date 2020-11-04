@@ -2,9 +2,9 @@
 FlaUI has some base concepts / classes that should be known when using FlaUI. The most important classes are described in this section.
 
 ## AutomationElement
-All ui elements are wrapped in an ```AutomationElement``` by FlaUI. These object contains the most useful methods when interacting with ui elements.<br />
-There are various ```As...``` methods which just wrap the ```AutomationElement``` into another class (inherited from ```AutomationElement``` which usually contain more methods for easy interaction. For example the ```AsTextBox``` returns a ```TextBox``` object which contains a ```Text``` property which takes care of everything and just allows you to set or get the text of the ```TextBox```.<br />
-The ```AutomationElement``` allows you to get back to all native UIA methods and properties available so you can always implement your own controls as a subclass of an ```AutomationElement```.
+All ui elements are wrapped in an ```AutomationElement``` by FlaUI. This object contains the most useful methods when interacting with ui elements.<br />
+There are various ```As...``` methods which just wrap the ```AutomationElement``` into another class (inherited from ```AutomationElement``` which usually contains more methods for easy interaction). For example the ```AsTextBox``` returns a ```TextBox``` object which contains a ```Text``` property which takes care of everything and just allows you to set or get the text of the ```TextBox```.<br />
+The ```AutomationElement``` allows you to get back all available native UIA methods and properties so you can implement your own controls as a subclass of an ```AutomationElement```.
 
 ## AutomationProperty
 Properties of an ui element or an ui pattern are wrapped in ```AutomationProperty``` objects. There are different possibilities to access the effective value thru this object:
