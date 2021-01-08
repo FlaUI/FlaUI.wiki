@@ -1,5 +1,5 @@
 ### Can I use UIA2 and UIA3 at the same time?
-Theoretically yes but practically it seems to have some issues. It seems that as soon as you loaded UIA2 in a process or appdomain, all further results in the same process will always be like you use UIA2 even thou you use UIA3. So the best is to have UIA2 and UIA3 in different processes
+Theoretically yes but practically it seems to have some issues. It seems that as soon as you loaded UIA2 in a process or appdomain, all further results in the same process will always be like you use UIA2 even though you use UIA3. So the best is to have UIA2 and UIA3 in different processes
 
 ### How can I improve performance issues in an UI application which uses FlaUI?
 Basically it should just work. But if you use some FlaUI methods which interact with your application itself from the UI thread of your application, you might see weird behaviors (for example if you register for the FocusChangedEvent).<br />
