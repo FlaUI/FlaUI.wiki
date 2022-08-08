@@ -54,6 +54,6 @@ ClearAutomationEventsHelper.IsEnabled = false;
 ### The bound command on a `ToggleButton` is not executed when it is toggled with `Toggle()`
 This is an issue with the `ToggleButtonAutomationPeer`. So either create your own `ToggleButton` with a fixed `AutomationPeer` or just use `Click()`.
 
-# FlauInspect
+# FlaUInspect
 ### Certain controls do not show in FlaUInspect or show strange errors
 First you can try to start FlaUInspect as admin since it only can see controls which have the same or a lower privilege. Additionally check the bitness of your applications. There can be some problems if the app to inspect is 64 bit and FlaUInspect was started as 32 bit (example tree view items in WinForms).
