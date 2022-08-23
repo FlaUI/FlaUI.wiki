@@ -38,7 +38,7 @@ public class MyTestFixture : FlaUITestBase
 ```
 The minimum methods that needs to be implemented are the `GetAutomation` and the `StartApplication` method.
 
-There are also several other methods and properties that an be adjusted.
+There are also several other methods and properties that can be adjusted.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
