@@ -28,4 +28,4 @@ Currently know are the following:
 ### How can I run FlaUI tests on a build server/agent?
 This can get tricky. In general, UI tests need a desktop session in order to interact with the application. Altough it is possible to run the tests without a desktop session if they solely work with UIA patterns (so no mouse). In order to get a desktop session to also use the mouse, the following tips might help you:
 * Make sure the build agent automatically logs in a user on startup (by using the Registry). As an alternative, you can try to RDP to the build agent before running tests automatically (for example with FreeRDP).
-* Make sure to never disconnect from RDP with just closing, use a script like `tscon 1 /dest:console` or even better: Don't use RDP, use VNC (like TightVNC) which never closes an users desktop session.
+* Make sure to never disconnect from RDP with just closing, use a script like `tscon 1 /dest:console` or even better: Don't use RDP, use VNC (like TightVNC) which never closes a users desktop session.
