@@ -50,7 +50,7 @@ There are also several other methods and properties that can be adjusted.
 | CaptureImage | Method | Method which captures the image for the video and screen shots. |
 
 ## NUnitProgressLogger
-This is a FlaUI logger which loggs to the NUnit progress stream so that the messages are immediately visible in the NUnit console output.
+This is a FlaUI logger which logs to the NUnit progress stream so that the messages are immediately visible in the NUnit console output.
 
 ### Usage
 The usage is fairly simple, just set the default logger to an instance of this logger:
