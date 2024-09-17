@@ -46,7 +46,7 @@ image.ToFile(@"c:\temp\screen.png");
 
 # Videos
 FlaUI now provides (experimental) support for capturing videos. \
-To record a video, use the `VideRecorder` class. \
+To record a video, use the `VideoRecorder` class. \
 It uses the `ffmpeg.exe` and pipes recorded images to it to generate a h.264 video. \
 Note: ffmpeg can be downloaded by using `VideoRecorder.DownloadFFMpeg(@"C:\temp")` which then returns the full path to the executable. \
 You can define the framerate, the quality, the path to ffmpeg and the path to the output video. \
